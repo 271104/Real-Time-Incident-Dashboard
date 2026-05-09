@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Server CPU Spike",
+    "description": "CPU usage exceeded 95% on production server",
+    "category": "Infrastructure",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2026-05-08T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Login Authentication Failure",
+    "description": "Users unable to login using Google OAuth",
+    "category": "Security",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2026-05-08T09:30:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Database Connection Timeout",
+    "description": "MongoDB connection timing out intermittently",
+    "category": "Database",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2026-05-08T08:15:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Payment API Failure",
+    "description": "Third-party payment API returning 500 errors",
+    "category": "API",
+    "priority": "High",
+    "status": "Closed",
+    "createdAt": "2026-05-07T17:00:00Z"
+  },
+  {
+    "id": 5,
+    "title": "UI Button Alignment Issue",
+    "description": "Checkout button misaligned on mobile devices",
+    "category": "Frontend",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2026-05-07T14:20:00Z"
+  }
+]
